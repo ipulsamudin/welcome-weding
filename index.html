@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome Banner — Sarah & Syaiful</title>
+
+    <!-- Fonts: Cormorant + Great Vibes + Inter + Amiri (Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/banner.css">
+</head>
+<body>
+
+    <div class="screen-hint no-print">
+        <b>X-BANNER · 60 × 160 CM · SARAH &amp; SYAIFUL</b> &nbsp;·&nbsp;
+        Cetak / PDF: <kbd>Ctrl+P</kbd> → Paper size <b>Custom 600 × 1600 mm</b> · Margins <b>None</b> · Background graphics <b>ON</b>.
+    </div>
+
+    <!-- SVG sprite: 8-point Islamic star & botanical line-art -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <!-- 8-point star (Islamic geometric) -->
+            <symbol id="star8" viewBox="0 0 100 100">
+                <g fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="15" y="15" width="70" height="70" transform="rotate(0 50 50)"/>
+                    <rect x="15" y="15" width="70" height="70" transform="rotate(45 50 50)"/>
+                    <circle cx="50" cy="50" r="4" fill="currentColor" stroke="none"/>
+                </g>
+            </symbol>
+
+            <!-- 8-point star filled -->
+            <symbol id="star8-filled" viewBox="0 0 100 100">
+                <g fill="currentColor">
+                    <polygon points="50,5 60,35 90,35 65,55 75,90 50,70 25,90 35,55 10,35 40,35" opacity="0.15"/>
+                    <g stroke="currentColor" stroke-width="1.8" fill="none">
+                        <rect x="18" y="18" width="64" height="64"/>
+                        <rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)"/>
+                    </g>
+                    <circle cx="50" cy="50" r="6"/>
+                </g>
+            </symbol>
+
+            <!-- Small diamond -->
+            <symbol id="diamond" viewBox="0 0 100 100">
+                <g fill="none" stroke="currentColor" stroke-width="1.5">
+                    <polygon points="50,10 90,50 50,90 10,50"/>
+                    <polygon points="50,25 75,50 50,75 25,50"/>
+                    <circle cx="50" cy="50" r="3" fill="currentColor"/>
+                </g>
+            </symbol>
+
+            <!-- Botanical corner spray — thin gold line-art -->
+            <symbol id="botanical-corner" viewBox="0 0 200 200">
+                <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                    <!-- main curved stem from corner -->
+                    <path d="M20,180 C40,140 70,110 110,90 C140,75 170,50 190,20"/>
+                    <!-- secondary curve -->
+                    <path d="M20,180 C50,160 80,150 110,140" opacity="0.7"/>
+                    <path d="M20,180 C40,170 55,155 70,140" opacity="0.5"/>
+                </g>
+                <!-- Leaves along stem -->
+                <g fill="currentColor" opacity="0.75">
+                    <ellipse cx="60" cy="130" rx="8" ry="3" transform="rotate(-45 60 130)"/>
+                    <ellipse cx="75" cy="145" rx="10" ry="3.5" transform="rotate(-25 75 145)"/>
+                    <ellipse cx="95" cy="115" rx="10" ry="3.5" transform="rotate(-45 95 115)"/>
+                    <ellipse cx="115" cy="130" rx="9" ry="3.5" transform="rotate(-10 115 130)"/>
+                    <ellipse cx="135" cy="90" rx="11" ry="4" transform="rotate(-50 135 90)"/>
+                    <ellipse cx="155" cy="105" rx="10" ry="3.5" transform="rotate(-20 155 105)"/>
+                    <ellipse cx="165" cy="65" rx="9" ry="3.5" transform="rotate(-55 165 65)"/>
+                    <ellipse cx="180" cy="80" rx="8" ry="3" transform="rotate(-25 180 80)"/>
+                </g>
+                <!-- Small flowers (5-petal) -->
+                <g fill="currentColor" opacity="0.9">
+                    <g transform="translate(45,150)">
+                        <circle r="4" fill="none" stroke="currentColor" stroke-width="1"/>
+                        <circle cx="0" cy="-6" r="2.5"/>
+                        <circle cx="5.7" cy="-1.85" r="2.5"/>
+                        <circle cx="3.5" cy="4.85" r="2.5"/>
+                        <circle cx="-3.5" cy="4.85" r="2.5"/>
+                        <circle cx="-5.7" cy="-1.85" r="2.5"/>
+                        <circle r="1.5" fill="#7F3F2B"/>
+                    </g>
+                    <g transform="translate(120,105)">
+                        <circle r="3.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                        <circle cx="0" cy="-5" r="2.2"/>
+                        <circle cx="4.75" cy="-1.55" r="2.2"/>
+                        <circle cx="2.94" cy="4.05" r="2.2"/>
+                        <circle cx="-2.94" cy="4.05" r="2.2"/>
+                        <circle cx="-4.75" cy="-1.55" r="2.2"/>
+                        <circle r="1.2" fill="#7F3F2B"/>
+                    </g>
+                    <g transform="translate(175,45)">
+                        <circle r="3" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                        <circle cx="0" cy="-4" r="1.8"/>
+                        <circle cx="3.8" cy="-1.25" r="1.8"/>
+                        <circle cx="2.35" cy="3.25" r="1.8"/>
+                        <circle cx="-2.35" cy="3.25" r="1.8"/>
+                        <circle cx="-3.8" cy="-1.25" r="1.8"/>
+                        <circle r="1" fill="#7F3F2B"/>
+                    </g>
+                </g>
+                <!-- Tiny buds -->
+                <g fill="#A85A44" opacity="0.8">
+                    <circle cx="88" cy="122" r="2"/>
+                    <circle cx="145" cy="75" r="1.8"/>
+                    <circle cx="35" cy="165" r="2"/>
+                </g>
+            </symbol>
+        </defs>
+    </svg>
+
+    <div class="banner" data-invite-url="http://localhost/undangan-digital/undangan/">
+
+        <!-- Decorative frame border with corner dots -->
+        <div class="frame-border"></div>
+
+        <!-- Corner botanicals (4 corners) -->
+        <svg class="corner-botanical tl" viewBox="0 0 200 200"><use href="#botanical-corner"/></svg>
+        <svg class="corner-botanical tr" viewBox="0 0 200 200"><use href="#botanical-corner"/></svg>
+        <svg class="corner-botanical bl" viewBox="0 0 200 200"><use href="#botanical-corner"/></svg>
+        <svg class="corner-botanical br" viewBox="0 0 200 200"><use href="#botanical-corner"/></svg>
+
+        <!-- 1. Bismillah -->
+        <div class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+        <div class="bismillah-latin">bismillāhir-raḥmānir-raḥīm</div>
+
+        <!-- 2. Eyebrow -->
+        <div class="eyebrow">
+            <span class="word">the wedding of</span>
+        </div>
+
+        <!-- 3. Names -->
+        <div class="names">
+            <span class="name">Sarah</span>
+            <div class="amp-block">
+                <span class="line"></span>
+                <span class="amp">&amp;</span>
+                <span class="line"></span>
+            </div>
+            <span class="name">Syaiful</span>
+        </div>
+
+        <!-- 4. Hero photo (arch/mihrab) — gallery/25.png -->
+        <div class="hero-photo">
+            <img src="assets/img/hero.png"
+                 alt="Sarah &amp; Syaiful">
+        </div>
+
+        <!-- 5. Thumbnails — gallery/38.png, gallery/29.png, gallery/28.png -->
+        <div class="thumb-row">
+            <div class="thumb">
+                <img src="assets/img/thumb-1.png"
+                     alt="Prewedding 1"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="thumb-fallback" style="display:none;">Photo 38</div>
+            </div>
+            <div class="thumb">
+                <img src="assets/img/thumb-2.png"
+                     alt="Prewedding 2"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="thumb-fallback" style="display:none;">Photo 29</div>
+            </div>
+            <div class="thumb">
+                <img src="assets/img/thumb-3.png"
+                     alt="Prewedding 3"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="thumb-fallback" style="display:none;">Photo 28</div>
+            </div>
+        </div>
+
+        <!-- 6. Geometric pattern divider -->
+        <div class="geo-divider">
+            <span class="line"></span>
+            <span class="pattern">
+                <svg viewBox="0 0 100 100"><use href="#star8"/></svg>
+                <svg class="center" viewBox="0 0 100 100"><use href="#star8-filled"/></svg>
+                <svg viewBox="0 0 100 100"><use href="#star8"/></svg>
+            </span>
+            <span class="line"></span>
+        </div>
+
+        <!-- 7. Date panel -->
+        <div class="date-panel">
+            <div class="date-day">minggu</div>
+            <div class="date-big">06<span class="dot">.</span>12<span class="dot">.</span>2026</div>
+            <div class="date-hijri">26 Jumādā al-Ūlā 1448 H</div>
+            <div class="date-time">
+                Akad <span class="sep">·</span> 09.00 WIB
+            </div>
+        </div>
+
+        <!-- 8. Venue -->
+        <div class="venue">
+            <div class="venue-label">Venue</div>
+            <div class="venue-name">Basecamp Konsep Depok</div>
+            <div class="venue-address">
+                Pedurenan Depok, Jln. Nayan RT 06 RW 01<br>
+                Cisalak Pasar &middot; Kec. Cimanggis<br>
+                Kota Depok &middot; Jawa Barat 16452
+            </div>
+        </div>
+
+        <!-- 9. QR -->
+        <div class="qr-block">
+            <div class="qr-box" id="qrBox">
+                <canvas id="qrCanvas" width="220" height="220"></canvas>
+            </div>
+            <div class="qr-label">
+                <div class="qr-title">Undangan Digital</div>
+                <div class="qr-desc">
+                    Pindai <b>QR code</b> untuk membuka undangan lengkap, konfirmasi kehadiran,
+                    galeri foto pre-wedding, dan detail acara akad &amp; resepsi.
+                </div>
+            </div>
+        </div>
+
+        <!-- 10. Bottom signature -->
+        <div class="bottom-sig">
+            <div class="quote">— with love &amp; grateful hearts —</div>
+            <span class="mark">Sarah &amp; Syaiful</span>
+            <div class="divider">
+                <span class="line"></span>
+                <span class="year">MMXXVI</span>
+                <span class="line"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- QR generator -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+    <script>
+        (function () {
+            const banner = document.querySelector('.banner');
+            const inviteUrl = banner.getAttribute('data-invite-url') || window.location.href;
+            const qr = qrcode(0, 'H');
+            qr.addData(inviteUrl);
+            qr.make();
+            const svgTag = qr.createSvgTag({ cellSize: 6, margin: 2 });
+            const box = document.getElementById('qrBox');
+            box.innerHTML = svgTag;
+            const svg = box.querySelector('svg');
+            if (svg) {
+                svg.removeAttribute('width');
+                svg.removeAttribute('height');
+                svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+                svg.style.width  = '100%';
+                svg.style.height = '100%';
+                svg.style.display = 'block';
+            }
+        })();
+    </script>
+</body>
+</html>
